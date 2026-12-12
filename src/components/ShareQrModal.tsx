@@ -44,7 +44,7 @@ export const ShareQrModal: React.FC<ShareQrModalProps> = ({
         if (cancelled) return;
         setShareData(data);
 
-        const prefix = 'https://stooper-looper.ai.studio/?project=';
+        const prefix = 'https://jacksonic.github.io/stooper-looper-midi/?project=';
         const qrInput: QRCode.QRCodeSegment[] | string =
           data.encoding === 'base32-zip' && data.url.startsWith(prefix)
             ? [
