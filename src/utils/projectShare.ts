@@ -25,7 +25,7 @@ import {
 import { clampBarsCount, ensureProjectSegments } from './segments';
 
 const QUERY_PARAM_KEYS = ['project', 'data', 'p'] as const;
-const PUBLIC_SHARE_ORIGIN = 'https://stooper-looper.ai.studio';
+const PUBLIC_SHARE_ORIGIN = 'https://jacksonic.github.io/stooper-looper-midi/';
 const BASE32_ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
 
 type NoteTuple = [number, number, number, number]; // [midi, step, durationSteps, velocity]
