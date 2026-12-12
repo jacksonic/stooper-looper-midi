@@ -1,0 +1,6 @@
+{
+  "name": "LoopForge MIDI Synth & Workstation",
+  "description": "Multi-track looping MIDI synthesizer with arpeggiator, live music score display, chord builder, piano keyboard, drum machine pads, Web MIDI hardware support, and JSON/MIDI/WAV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
