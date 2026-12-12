@@ -5,9 +5,9 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
+  base: '/stooper-looper-midi/',
   return {
     plugins: [
-      base = '/stooper-looper-midi/',
       react(),
       tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
